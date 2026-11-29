@@ -81,17 +81,3 @@ Is the industry ready to do that work? Or does it keep optimising for throughput
 I think the answer to that is still genuinely open.
 
 ---
-
-<!-- 
-AUTHOR FLAGS — passages to review before publishing:
-
-1. **Aliens / Burke parallel (precision):** Burke's motivation in the film is profit and cover-up — he's actively malicious, not merely negligent. The parallel as written maps him to "organisations that skip the Strategic Phase," which is a structural/negligence reading rather than a bad-faith reading. This works rhetorically but a film-literate reader may notice the stretch. Consider softening to "something like Burke's role" or adding a brief note that the parallel is structural rather than motivational, if precision matters more than momentum here.
-
-2. **"does real work for me when I explain this" (Aliens section opener):** This phrasing was chosen to avoid the banned "I keep coming back to..." variant. It's close but distinct. Review whether it still sounds natural in Herbert's voice or whether a simpler opener works better — e.g. "There's a scene in *Aliens* (1986) worth pausing on here."
-
-3. **Closing tone:** The brief asked for an "open question, not punchline." Current closing ends on "I think the answer to that is still genuinely open." This lands as a stance rather than a pure question. If Herbert prefers to close on a literal open question (e.g. "What would it take for the organisations around those tools to catch up?"), that's an easy adjustment. Current version reads as measured and honest — but flag for Herbert to decide.
-
-4. **Word count:** Approximately 1,380 words (body text, excluding frontmatter). Within the 1,300–1,500 target.
-
-5. **APEX description — "nine domains":** The article mentions nine domains distributed across three phases but doesn't name any of them. This is intentional (the APEX article link handles that depth), but if Herbert wants one concrete example — e.g. "the Business Context domain, owned by whoever knows the market best" — it could ground the framework claim more quickly. Currently left at the structural level to keep this article tight and not duplicate the APEX post.
--->
