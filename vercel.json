@@ -11,5 +11,17 @@
       "source": "/downloads/:path*",
       "destination": "https://bulhkuohv8utm7vd.public.blob.vercel-storage.com/site-assets/downloads/:path*"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/posts/why-saas-business-model-is-changing",
+      "destination": "/posts/blog_article_ai_saas_explained_youtube/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/why-saas-business-model-is-changing/",
+      "destination": "/posts/blog_article_ai_saas_explained_youtube/",
+      "permanent": true
+    }
   ]
 }
