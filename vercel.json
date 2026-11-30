@@ -23,5 +23,20 @@
       "destination": "/posts/blog_article_ai_saas_explained_youtube/",
       "permanent": true
     }
+  ],
+  "headers": [
+    {
+      "source": "/embeds/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "frame-ancestors 'self'"
+        }
+      ]
+    }
   ]
 }
