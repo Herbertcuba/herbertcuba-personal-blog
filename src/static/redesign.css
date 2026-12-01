@@ -1144,4 +1144,7 @@ h1,h2,h3,h4{font-family:var(--font-display);font-weight:700;letter-spacing:-0.01
   .alt-ladder__cell{display:grid;grid-template-columns:72px 1fr;column-gap:12px;row-gap:2px;padding:12px 40px 12px 12px;}
   .alt-ladder__verb{display:block;grid-row:1 / span 2;font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--green);padding-top:3px;}
   .alt-ladder__cell strong{padding-right:0;}
+  .alt-ladder__row > .alt-ladder__cell:nth-child(2){order:3;}
+  .alt-ladder__row > .alt-ladder__cell:nth-child(3){order:2;}
+  .alt-ladder__row > .alt-ladder__cell:nth-child(4){order:1;}
 }
