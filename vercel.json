@@ -26,6 +26,24 @@
   ],
   "headers": [
     {
+      "source": "/drafts",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/drafts/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
       "source": "/embeds/(.*)",
       "headers": [
         {
