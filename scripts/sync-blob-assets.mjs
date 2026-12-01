@@ -1,6 +1,8 @@
 import { createHash } from "node:crypto";
 import { mkdir, readFile, readdir, stat, writeFile } from "node:fs/promises";
-import { extname, join, relative, sep } from "node:path";
+import { join, relative, sep } from "node:path";
+
+import { contentType } from "./blob-content-types.mjs";
 
 const CACHE_DIR = join(process.cwd(), ".cache");
 const BUILD_MANIFEST = join(CACHE_DIR, "blob-assets.json");
@@ -32,19 +34,6 @@ async function walk(directory) {
   }
 
   return files;
-}
-
-function contentType(pathname) {
-  const types = {
-    ".gif": "image/gif",
-    ".jpeg": "image/jpeg",
-    ".jpg": "image/jpeg",
-    ".pdf": "application/pdf",
-    ".png": "image/png",
-    ".svg": "image/svg+xml",
-    ".webp": "image/webp",
-  };
-  return types[extname(pathname).toLowerCase()] || "application/octet-stream";
 }
 
 async function localAssets() {
