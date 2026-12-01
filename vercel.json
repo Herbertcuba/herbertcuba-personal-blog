@@ -35,7 +35,7 @@
       ]
     },
     {
-      "source": "/drafts/:path*",
+      "source": "/drafts/(.*)",
       "headers": [
         {
           "key": "X-Robots-Tag",
