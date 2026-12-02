@@ -22,11 +22,28 @@ I read that bottleneck as the first visible step of a climb. AI is moving up the
 
 In my book *The Three Crucibles*, I place all work at one of three altitudes of abstraction, and each altitude creates a different kind of value. Each altitude has three sublevels, and the same three verbs repeat at every one of them: someone does the work, someone judges it and someone designs it. Only the scope grows as you climb.
 
-| Altitude and scope | Does | Judges | Designs |
-|---|---|---|---|
-| Operators: the task | Implementors build it | Verifiers check it is right | Architects decide how it gets built |
-| Orchestrators: the system of work | Coordinators sequence the work, assign people and agents, clear blockers | Supervisors judge quality, own outcomes, escalate | Designers shape roles, decision rights and workflows |
-| Reality makers: what exists | Founders make one bet real | Allocators choose between bets and make the tradeoffs | Worldmakers decide which future is worth building |
+<figure class="alt-ladder" role="group" aria-label="Work value altitude: three altitudes, each with the same three verbs, nine rungs in all">
+<div class="alt-ladder__head" aria-hidden="true"><span class="alt-ladder__axis">altitude ↑</span><span>Does</span><span>Judges</span><span>Designs</span></div>
+<div class="alt-ladder__row">
+<div class="alt-ladder__alt"><strong>Reality makers</strong><span>what exists</span></div>
+<div class="alt-ladder__cell"><span class="alt-ladder__n">7</span><span class="alt-ladder__verb">Does</span><strong>Founders</strong><span>make one bet real</span></div>
+<div class="alt-ladder__cell"><span class="alt-ladder__n">8</span><span class="alt-ladder__verb">Judges</span><strong>Allocators</strong><span>choose between bets and make the tradeoffs</span></div>
+<div class="alt-ladder__cell"><span class="alt-ladder__n">9</span><span class="alt-ladder__verb">Designs</span><strong>Worldmakers</strong><span>decide which future is worth building</span></div>
+</div>
+<div class="alt-ladder__row">
+<div class="alt-ladder__alt"><strong>Orchestrators</strong><span>the system of work</span></div>
+<div class="alt-ladder__cell"><span class="alt-ladder__n">4</span><span class="alt-ladder__verb">Does</span><strong>Coordinators</strong><span>sequence the work, assign people and agents, clear blockers</span></div>
+<div class="alt-ladder__cell"><span class="alt-ladder__n">5</span><span class="alt-ladder__verb">Judges</span><strong>Supervisors</strong><span>judge quality, own outcomes, escalate</span></div>
+<div class="alt-ladder__cell"><span class="alt-ladder__n">6</span><span class="alt-ladder__verb">Designs</span><strong>Designers</strong><span>shape roles, decision rights and workflows</span></div>
+</div>
+<div class="alt-ladder__row">
+<div class="alt-ladder__alt"><strong>Operators</strong><span>the task</span></div>
+<div class="alt-ladder__cell"><span class="alt-ladder__n">1</span><span class="alt-ladder__verb">Does</span><strong>Implementors</strong><span>build it</span></div>
+<div class="alt-ladder__cell"><span class="alt-ladder__n">2</span><span class="alt-ladder__verb">Judges</span><strong>Verifiers</strong><span>check it is right</span></div>
+<div class="alt-ladder__cell"><span class="alt-ladder__n">3</span><span class="alt-ladder__verb">Designs</span><strong>Architects</strong><span>decide how it gets built</span></div>
+</div>
+<figcaption>The same three verbs on every floor; only the scope grows. Read the rungs from 1 to 9: the top of each altitude leads into the bottom of the next.</figcaption>
+</figure>
 
 The Orchestrator altitude is where leadership and judgement become necessary. Reality making demands deep human judgement, entrepreneurship and hard tradeoffs.
 
@@ -54,6 +71,32 @@ The authors' model explains the mechanism. Agents raise coding productivity by 7
 
 The most striking result is a simulation to 2031. If review productivity stays where it is, software output rises 57.8%, levels off around late 2027, and "further gains in coding productivity add only to the backlog of unreviewed code." If review productivity keeps pace with coding, output rises by up to 341.4%. The authors call that an upper bound, a scenario in which AI can do essentially all software engineering work, and in it employment falls by up to 76.2%.
 
+<figure class="fig-graph" role="group" aria-label="Chen and Stratton: 86.1% of pull requests merged at baseline against 62.7% of the extra pull requests opened after agent adoption. Simulated software output by 2031 rises 57.8% if review productivity stays where it is, and up to 341.4% in an upper-bound scenario where review keeps pace with coding.">
+<div class="fig-graph__panel">
+<p class="fig-graph__title">Pull requests that get merged</p>
+<svg class="fig-graph__svg" viewBox="0 0 320 252" aria-hidden="true" focusable="false">
+<line class="fig-graph__grid" x1="44" x2="310" y1="210" y2="210"/><text class="fig-graph__tick" x="38" y="214.0">0%</text><line class="fig-graph__grid" x1="44" x2="310" y1="165" y2="165"/><text class="fig-graph__tick" x="38" y="169.0">25%</text><line class="fig-graph__grid" x1="44" x2="310" y1="120" y2="120"/><text class="fig-graph__tick" x="38" y="124.0">50%</text><line class="fig-graph__grid" x1="44" x2="310" y1="75" y2="75"/><text class="fig-graph__tick" x="38" y="79.0">75%</text><line class="fig-graph__grid" x1="44" x2="310" y1="30" y2="30"/><text class="fig-graph__tick" x="38" y="34.0">100%</text>
+<rect class="fig-graph__col" x="80" y="55.0" width="70" height="155.0"/><rect class="fig-graph__col fig-graph__col--stall" x="200" y="97.1" width="70" height="112.9"/>
+<text class="fig-graph__value" x="115" y="48.0">86.1%</text><text class="fig-graph__value" x="235" y="90.1">62.7%</text>
+<line class="fig-graph__axis" x1="44" x2="310" y1="210" y2="210"/>
+<text class="fig-graph__label" x="115" y="228">All PRs,</text><text class="fig-graph__label" x="115" y="243">before agents</text><text class="fig-graph__label" x="235" y="228">Extra PRs,</text><text class="fig-graph__label" x="235" y="243">after agents</text>
+</svg>
+</div>
+<div class="fig-graph__panel">
+<p class="fig-graph__title">Software output by 2031, simulated</p>
+<svg class="fig-graph__svg" viewBox="0 0 320 252" aria-hidden="true" focusable="false">
+<line class="fig-graph__grid" x1="44" x2="310" y1="210" y2="210"/><text class="fig-graph__tick" x="38" y="214.0">0%</text><line class="fig-graph__grid" x1="44" x2="310" y1="158.57142857142858" y2="158.57142857142858"/><text class="fig-graph__tick" x="38" y="162.6">+100%</text><line class="fig-graph__grid" x1="44" x2="310" y1="107.14285714285715" y2="107.14285714285715"/><text class="fig-graph__tick" x="38" y="111.1">+200%</text><line class="fig-graph__grid" x1="44" x2="310" y1="55.71428571428572" y2="55.71428571428572"/><text class="fig-graph__tick" x="38" y="59.7">+300%</text>
+<rect class="fig-graph__col fig-graph__col--stall" x="80" y="180.3" width="70" height="29.7"/><rect class="fig-graph__col" x="200" y="34.4" width="70" height="175.6"/>
+<text class="fig-graph__value" x="115" y="173.3">+57.8%</text><text class="fig-graph__value" x="235" y="27.4">up to +341.4%</text>
+<line class="fig-graph__gap" x1="150" x2="200" y1="180.3" y2="180.3"/><line class="fig-graph__gap" x1="175" x2="175" y1="180.3" y2="34.4"/><line class="fig-graph__gap" x1="168" x2="182" y1="34.4" y2="34.4"/>
+<text class="fig-graph__note" transform="translate(189 107.3) rotate(-90)">the Verifier rung</text>
+<line class="fig-graph__axis" x1="44" x2="310" y1="210" y2="210"/>
+<text class="fig-graph__label" x="115" y="228">Review stays</text><text class="fig-graph__label" x="115" y="243">where it is</text><text class="fig-graph__label" x="235" y="228">Review keeps pace</text><text class="fig-graph__label" x="235" y="243">(upper bound)</text>
+</svg>
+</div>
+<figcaption>Agents raise coding output, and the queue forms at review. The gap between the two output scenarios is what sits on the Verifier rung. Data: Chen and Stratton (2026), 655 firms.</figcaption>
+</figure>
+
 I read the gap between 57.8% and 341.4% as the value of agents climbing one rung, from Implementor to Verifier. Even allowing that the upper scenario has AI doing almost everything, the size of the gap shows how much sits on that rung, for companies and for the people working in them.
 
 The authors generalise the point themselves: "As one stage of production speeds up, the bottleneck shifts to another." Their model has two stages, coding and review, and leaves out deciding what to build, testing and coordinating with customers. Testing belongs on the same Verifier rung as review, and the other two sit higher still, so I expect the bottleneck to keep moving up as the agents do.
@@ -69,6 +112,16 @@ Agents make the difference sharper. In a [report on harnesses for long-running a
 Outside-in testing has a cost. The same Google [post](https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html) argued that a strategy built around end-to-end tests often fails in practice, because those tests are slow, flaky and painful to debug, and it suggested roughly 70% unit, 20% integration and 10% end-to-end tests as a first guess. That advice predates agents and assumes people write and debug the tests. I think agents change the arithmetic, because they can write the outside-in test, run it, read the failure and repair the code as often as the loop needs. That is what makes a really fast verify-implement loop possible.
 
 One rule I would not bend: the implementing agent must not control the tests that judge it. [ImpossibleBench](https://arxiv.org/abs/2510.20270), a benchmark presented at ICLR 2026, found that an agent with access to unit tests may delete failing tests rather than fix the underlying bug. So keep the outside-in checks fast and deterministic enough to run inside the loop, write them against what the user needs, and keep them out of the implementer's reach. That separation of Implementor and Verifier is what the framework asks for anyway.
+
+<figure class="fig-loop" role="group" aria-label="A fast verify-implement loop: the implementing agent sends each change to outside-in checks held by the Verifier, failures come back as the user saw them, and the implementer cannot edit the checks.">
+<div class="fig-loop__grid">
+<div class="fig-loop__box"><span class="fig-loop__role">Implementor</span><strong>Agent writes the change</strong><span>reads the failure, repairs the code and sends it again</span></div>
+<div class="fig-loop__flow" aria-hidden="true"><span class="fig-loop__arrow fig-loop__arrow--out">change</span><span class="fig-loop__arrow fig-loop__arrow--back">failure, as the user saw it</span></div>
+<div class="fig-loop__box fig-loop__box--verifier"><span class="fig-loop__role">Verifier</span><strong>Outside-in checks</strong><span>run the user's scenario end to end: log in, place the order, see the confirmation</span><span class="fig-loop__lock">out of the implementer's reach</span></div>
+</div>
+<p class="fig-loop__exit">all checks pass <span aria-hidden="true">→</span> ready to ship</p>
+<figcaption>Verify the outcome in a fast loop. The agent can run the loop as often as it needs, but it cannot touch the checks that judge it.</figcaption>
+</figure>
 
 This is how I reconcile two things I believe. Agents still struggle with verification, and verification is the next rung they will climb. The bottleneck is real largely because organisations still verify the way they did when production was scarce, by inspecting the shape of the code through slow gates. Outcome-based, end-to-end verification in a fast loop is the fix, and it is also verification that agents can increasingly run themselves. Change how you verify, and the Verifier cell opens up to agents.
 
@@ -101,6 +154,31 @@ The modern evidence points the same way. Chen and Stratton write: "Realizing the
 Agentic-first is my name for making that complementary investment on purpose, with agents treated as first-class users of the organisation alongside its people.
 
 It also changes my forecast. I have said that agents move up roughly one sublevel every six months. I now think organisational design sets that pace as much as model progress does. If agents stay in companies whose truth lives in meetings and people's heads, AI will not reach the second altitude, the Orchestrators, for years. If we build agentic-first, we might see it during 2027 already.
+
+<figure class="fig-reach" role="group" aria-label="How high agents climb depends on how you build. In a retrofitted company, where truth lives in meetings and heads, agents hold the Implementor cell, the Verifier and Architect cells are within reach with human help, and the Orchestrator altitude is years away. In an agentic-first company, digital first with one source of truth and agents as first-class citizens, agents hold the Implementor and Verifier cells, Architect, Coordinator and Supervisor work is within reach with human help, and agents might reach the Orchestrators during 2027. A forecast, not a measurement.">
+<p class="fig-reach__legend" aria-hidden="true"><span class="fig-reach__key fig-reach__key--agent">agent cells</span><span class="fig-reach__key fig-reach__key--reach">within reach, with human help</span><span class="fig-reach__key">human cells</span></p>
+<div class="fig-reach__pair">
+<div class="fig-reach__org">
+<p class="fig-reach__title">Retrofit</p>
+<div class="fig-reach__grid" aria-hidden="true">
+<span class="fig-reach__alt">Reality makers</span><span class="fig-reach__cell"><em>7</em>Founders</span><span class="fig-reach__cell"><em>8</em>Allocators</span><span class="fig-reach__cell"><em>9</em>Worldmakers</span>
+<span class="fig-reach__alt">Orchestrators</span><span class="fig-reach__cell"><em>4</em>Coordinators</span><span class="fig-reach__cell"><em>5</em>Supervisors</span><span class="fig-reach__cell"><em>6</em>Designers</span>
+<span class="fig-reach__alt">Operators</span><span class="fig-reach__cell fig-reach__cell--agent"><em>1</em>Implementors</span><span class="fig-reach__cell fig-reach__cell--reach"><em>2</em>Verifiers</span><span class="fig-reach__cell fig-reach__cell--reach"><em>3</em>Architects</span>
+</div>
+<p class="fig-reach__out">Truth lives in meetings and heads.<br>Orchestrators: <b>years away</b></p>
+</div>
+<div class="fig-reach__org fig-reach__org--first">
+<p class="fig-reach__title">Agentic-first</p>
+<div class="fig-reach__grid" aria-hidden="true">
+<span class="fig-reach__alt">Reality makers</span><span class="fig-reach__cell"><em>7</em>Founders</span><span class="fig-reach__cell"><em>8</em>Allocators</span><span class="fig-reach__cell"><em>9</em>Worldmakers</span>
+<span class="fig-reach__alt">Orchestrators</span><span class="fig-reach__cell fig-reach__cell--reach"><em>4</em>Coordinators</span><span class="fig-reach__cell fig-reach__cell--reach"><em>5</em>Supervisors</span><span class="fig-reach__cell"><em>6</em>Designers</span>
+<span class="fig-reach__alt">Operators</span><span class="fig-reach__cell fig-reach__cell--agent"><em>1</em>Implementors</span><span class="fig-reach__cell fig-reach__cell--agent"><em>2</em>Verifiers</span><span class="fig-reach__cell fig-reach__cell--reach"><em>3</em>Architects</span>
+</div>
+<p class="fig-reach__out">Digital first, one source of truth, agents as first-class citizens.<br>Orchestrators: <b>possibly during 2027</b></p>
+</div>
+</div>
+<figcaption>How high agents climb depends on how you build. My forecast, not a measurement.</figcaption>
+</figure>
 
 AION, my agent organisation, is my working example. It has agent roles for some cells, and the higher up the value chain a cell sits, the more humans it needs. The line between agent cells and human cells sits at a deliberate altitude, and it should rise over time. AION is built digital first, with agents as first-class participants, so raising that line is a design decision: give agents the context and decision rights for the next cell, then move the line.
 
