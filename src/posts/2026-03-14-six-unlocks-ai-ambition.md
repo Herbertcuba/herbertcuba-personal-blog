@@ -62,7 +62,7 @@ In my work as a tech director, I see this shift clearly. The consultancy model u
 
 ## 6. Speed of Insight (Strategic Velocity)
 
-The final unlock ties everything together. I wrote about this in [The Coming Era of Strategic Velocity](https://cubagarcia.com/posts/write-blog-article-the-coming-era-of-strategic-velocity/) — when production stops being the bottleneck, the constraint shifts to strategic clarity and the courage to act fast. When building is cheap, fast, and high-quality by default, the natural move is to get ideas into code immediately. Skip the spec. Skip the meeting about the spec. Build a prototype and *then* decide if it has legs.
+The final unlock ties everything together. I wrote about this in [The Coming Era of Strategic Velocity](https://www.cubagarcia.com/posts/2026-02-23-strategic-velocity/) — when production stops being the bottleneck, the constraint shifts to strategic clarity and the courage to act fast. When building is cheap, fast, and high-quality by default, the natural move is to get ideas into code immediately. Skip the spec. Skip the meeting about the spec. Build a prototype and *then* decide if it has legs.
 
 The organization moves at the speed of insight, not the speed of process.
 
